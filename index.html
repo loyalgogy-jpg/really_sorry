@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Reveal</title>
+  <style>
+    body {
+      font-family: Arial;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      margin-top: 15px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="step1">
+  <h2>I want to say something</h2>
+  <button onclick="next(2)">Continue</button>
+</div>
+
+<div id="step2" style="display:none;">
+  <p>Tap on each</p>
+  <p>I Love You</p>
+  <p>You Are My Heart</p>
+  <p>Don't Be Angry</p>
+  <button onclick="next(3)">Next</button>
+</div>
+
+<div id="step3" style="display:none;">
+  <p>
+    I'm really sorry.  
+    Mera intention kabhi tumhe hurt karna nahi tha.  
+    Please mujhe maaf kar do.
+  </p>
+</div>
+
+<script>
+function next(step) {
+  document.getElementById("step1").style.display = "none";
+  document.getElementById("step2").style.display = "none";
+  document.getElementById("step3").style.display = "none";
+  document.getElementById("step" + step).style.display = "block";
+}
+</script>
+
+</body>
+</html>
